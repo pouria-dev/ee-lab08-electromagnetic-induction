@@ -1,7 +1,7 @@
 # Electromagnetic Induction Laboratory (Lab 08)
 
 <p align="center">
-  <img src="report/images/image.png" width="550">
+  <img src="figure/readme.jpg" width="550">
 </p>
 
 ## Overview
@@ -17,7 +17,7 @@ Unlike a traditional lab report, this project combines:
 - 🔋 RMS and Average Power derivation
 - 🔁 Transformer equations
 - 📈 MATLAB visualizations
-- 🔬 LTspice circuit simulations
+
 
 The purpose of this project was not only to complete the laboratory assignment but also to deeply understand the underlying physics and electrical engineering concepts.
 
